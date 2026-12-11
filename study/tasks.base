@@ -1,0 +1,13 @@
+filters:
+  and:
+    - file.inFolder("tasks")
+views:
+  - type: table
+    name: كل المهام
+    order:
+      - file.name
+      - note.status
+      - note.priority
+  - type: kanban
+    name: لوحة المهام
+    groupBy: note.status
